@@ -1,0 +1,120 @@
+%mem=800MB
+%chk=C:\Users\aminm\OneDrive\Desktop\iNTERVIEW\charmm-gui\charmm-gui-7215398115\gromacs\NMR RESULT 55.chk
+# nmr=giao b3lyp/3-21g scf=(xqc,maxcycle=500) geom=connectivity
+
+Title Card Required
+
+3 1
+ N(PDBName=N,ResName=GLY,ResNum=1)                   0   34.10530085   22.35348009   40.22518167 L
+ H(PDBName=HT1,ResName=GLY,ResNum=1)                 0   34.43252805   21.58139789   40.76967070 L
+ H(PDBName=HT2,ResName=GLY,ResNum=1)                 0   34.83481969   22.67487362   39.62528889 L
+ H(PDBName=HT3,ResName=GLY,ResNum=1)                 0   33.32287152   22.06013938   39.67168722 L
+ C(PDBName=CA,ResName=GLY,ResNum=1)                  0   33.69173426   23.44070540   41.12020686 L
+ H(PDBName=HA1,ResName=GLY,ResNum=1)                 0   34.52052050   23.75365895   41.71342680 L
+ H(PDBName=HA2,ResName=GLY,ResNum=1)                 0   32.90312847   23.09365348   41.75977267 L
+ C(PDBName=C,ResName=GLY,ResNum=1)                   0   33.18158698   24.62514601   40.28908513 L
+ O(PDBName=O,ResName=GLY,ResNum=1)                   0   33.96926925   25.53898743   39.92647347 L
+ N(PDBName=N,ResName=ARG,ResNum=2)                   0   31.88197899   24.68281584   39.95114118 L
+ H(PDBName=HN,ResName=ARG,ResNum=2)                  0   31.28061721   23.93301658   40.20222755 L
+ C(PDBName=CA,ResName=ARG,ResNum=2)                  0   31.35497971   25.83716497   39.22419505 L
+ H(PDBName=HA,ResName=ARG,ResNum=2)                  0   32.13390168   26.26139267   38.61391929 L
+ C(PDBName=CB,ResName=ARG,ResNum=2)                  0   30.18454680   25.38750479   38.32468597 L
+ H(PDBName=HB1,ResName=ARG,ResNum=2)                 0   29.42317953   24.94573396   38.93275344 L
+ H(PDBName=HB2,ResName=ARG,ResNum=2)                 0   29.78612842   26.23112414   37.80564324 L
+ C(PDBName=CG,ResName=ARG,ResNum=2)                  0   30.68909895   24.35720262   37.29930938 L
+ H(PDBName=HG1,ResName=ARG,ResNum=2)                 0   31.44599634   24.80321622   36.68917891 L
+ H(PDBName=HG2,ResName=ARG,ResNum=2)                 0   29.87938777   24.02888799   36.68401389 L
+ C(PDBName=CD,ResName=ARG,ResNum=2)                  0   31.28414570   23.14873767   38.04758070 L
+ H(PDBName=HD1,ResName=ARG,ResNum=2)                 0   31.66410994   22.44472513   37.33754554 L
+ H(PDBName=HD2,ResName=ARG,ResNum=2)                 0   30.53100330   22.68866200   38.64493061 L
+ N(PDBName=NE,ResName=ARG,ResNum=2)                  0   32.38113002   23.61287822   38.91466285 L
+ H(PDBName=HE,ResName=ARG,ResNum=2)                  0   32.18676445   23.87174629   39.86249814 L
+ C(PDBName=CZ,ResName=ARG,ResNum=2)                  0   33.62812647   23.69538061   38.44433961 L
+ N(PDBName=NH1,ResName=ARG,ResNum=2)                 0   33.87623951   23.39148297   37.21207209 L
+ H(PDBName=HH11,ResName=ARG,ResNum=2)                0   33.13531536   23.09205800   36.61134711 L
+ H(PDBName=HH12,ResName=ARG,ResNum=2)                0   34.81126236   23.45155263   36.86135546 L
+ N(PDBName=NH2,ResName=ARG,ResNum=2)                 0   34.58575780   24.08441371   39.22158148 L
+ H(PDBName=HH21,ResName=ARG,ResNum=2)                0   34.39274061   24.31769470   40.17466377 L
+ H(PDBName=HH22,ResName=ARG,ResNum=2)                0   35.52059613   24.14642345   38.87114978 L
+ C(PDBName=C,ResName=ARG,ResNum=2)                   0   30.85532736   26.90123987   40.23165622 L
+ O(PDBName=O,ResName=ARG,ResNum=2)                   0   29.88164292   27.62653954   39.89282083 L
+ N(PDBName=N,ResName=MET,ResNum=3)                   0   31.42508564   27.08780318   41.46083136 L
+ H(PDBName=HN,ResName=MET,ResNum=3)                  0   32.19931742   26.53793573   41.75031959 L
+ C(PDBName=CA,ResName=MET,ResNum=3)                  0   30.86185379   28.11739822   42.35097184 L
+ H(PDBName=HA,ResName=MET,ResNum=3)                  0   31.27771287   29.07990382   42.14332801 L
+ C(PDBName=CB,ResName=MET,ResNum=3)                  0   29.32961268   28.13249781   42.09452898 L
+ H(PDBName=HB1,ResName=MET,ResNum=3)                 0   28.85276219   28.88296817   42.69186790 L
+ H(PDBName=HB2,ResName=MET,ResNum=3)                 0   29.12262665   28.32932617   41.05494116 L
+ C(PDBName=CG,ResName=MET,ResNum=3)                  0   28.78672582   26.75400145   42.46961753 L
+ H(PDBName=HG1,ResName=MET,ResNum=3)                 0   27.72271403   26.74468790   42.39212624 L
+ H(PDBName=HG2,ResName=MET,ResNum=3)                 0   29.07977445   26.54708793   43.47373359 L
+ S(PDBName=SD,ResName=MET,ResNum=3)                  0   29.45008564   25.51466348   41.36416787 L
+ C(PDBName=CE,ResName=MET,ResNum=3)                  0   28.77401766   23.91323569   41.77126473 L
+ H(PDBName=HE1,ResName=MET,ResNum=3)                 0   29.06063389   23.65183551   42.76631564 L
+ H(PDBName=HE2,ResName=MET,ResNum=3)                 0   29.14815764   23.17741161   41.08654303 L
+ H(PDBName=HE3,ResName=MET,ResNum=3)                 0   27.70590491   23.94924274   41.70220421 L
+ C(PDBName=C,ResName=MET,ResNum=3)                   0   31.17363302   27.78490748   43.82298270 L
+ O(PDBName=O,ResName=MET,ResNum=3)                   0   31.42991511   27.51160624   45.03300057 L
+ C                                                   0   44.95936431   59.80752268   46.94787624 H
+ H                                                   0   45.31601857   58.79871262   46.94787624 H
+ H                                                   0   45.31603718   60.31192113   47.82152758 H
+ H                                                   0   45.31603718   60.31192113   46.07422490 H
+ H                                                   0   43.88936431   59.80753584   46.94787624 H
+
+ 1 2 1.0 3 1.0 4 1.0 5 1.0
+ 2
+ 3
+ 4
+ 5 6 1.0 7 1.0 8 1.0
+ 6
+ 7
+ 8 9 2.0 10 1.5
+ 9
+ 10 11 1.0 12 1.0
+ 11
+ 12 13 1.0 14 1.0 32 1.0
+ 13
+ 14 16 1.0 17 1.0 15 1.0
+ 15
+ 16
+ 17 18 1.0 19 1.0 20 1.0
+ 18
+ 19
+ 20 21 1.0 22 1.0 23 1.0
+ 21
+ 22
+ 23 25 1.5 24 1.0
+ 24
+ 25 26 2.0 29 2.0
+ 26 27 1.0 28 1.0
+ 27
+ 28
+ 29 31 1.0 30 1.0
+ 30
+ 31
+ 32 33 2.0 34 1.5
+ 33
+ 34 35 1.0 36 1.0
+ 35
+ 36 38 1.0 37 1.0 49 1.0
+ 37
+ 38 39 1.0 40 1.0 41 1.0
+ 39
+ 40
+ 41 42 1.0 43 1.0 44 1.0
+ 42
+ 43
+ 44 45 1.0
+ 45 46 1.0 47 1.0 48 1.0
+ 46
+ 47
+ 48
+ 49 50 2.0
+ 50
+ 51 52 1.0 53 1.0 54 1.0 55 1.0
+ 52
+ 53
+ 54
+ 55
+
+
