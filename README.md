@@ -254,6 +254,10 @@ This project optimized a computational workflow to predict NMR chemical shifts f
 Current analysis established a baseline for fragment performance:
 
 - **Mean Absolute Error (MAE)**: 23.67 ppm
+- Residue,Atom,Isotropic (σ),Calculated Shift (δ)
+Glycine-1,Cα​,137.84,57.26 ppm
+Arginine-2,Cα​,183.01,12.09 ppm
+Methionine-3,Cα​,122.87,72.23 ppm
 
 - **Probabilistic Framework**: Pipeline successfully integrates DP4 (relative) and DP5 (standalone) Bayesian logic for structural confidence scoring.
 
