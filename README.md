@@ -111,10 +111,6 @@ def calculate_dp5(calc, exp):
 
 mae, prob = calculate_dp5(calc_shifts, exp_shifts)
 
-
-
-print(f"--- AbbVie Structural Validation Report ---")
-
 print(f"Mean Absolute Error (MAE): {mae:.2f} ppm")
 
 print(f"DP5 Standalone Probability: {prob:.2f}%")
